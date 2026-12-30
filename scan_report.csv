@@ -1,0 +1,3 @@
+Port,Service,Status
+135,epmap,OPEN
+445,microsoft-ds,OPEN

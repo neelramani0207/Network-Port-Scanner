@@ -1,0 +1,2 @@
+Port 135 OPEN - Service: epmap
+Port 445 OPEN - Service: microsoft-ds
